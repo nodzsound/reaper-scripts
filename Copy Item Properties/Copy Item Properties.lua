@@ -1,5 +1,5 @@
 @description Copy Item Properties
-@version 1.0.1
+@version 1.0.2
 @author nodzsound
 @links 
      Website https://nico-dilz.com
@@ -23,14 +23,19 @@
  I hopy that you find this package helpful. To report any bugs, please mail to: 
  reapack@nico-dilz.com 
 @provides
-    [main] nodzsound-Copy_Item_Properties.lua
-    [main] nodzsound-Paste_Item_Properties_ALL.lua
-    [main] nodzsound-Paste_Item_Properties_LENGTH.lua
-    [main] nodzsound-Paste_Item_Properties_PITCH.lua
-    [main] nodzsound-Paste_Item_Properties_PLAYRATE.lua
-    [main] nodzsound-Paste_Item_Properties_FADES.lua
-    [main] nodzsound-Paste_Item_Properties_FADE-IN.lua
-    [main] nodzsound-Paste_Item_Properties_FADE-OUT.lua
+    [main] nodz-Copy_Item_Properties.lua
+    [main] nodz-Paste_Item_Properties_ALL.lua
+    [main] nodz-Paste_Item_Properties_LENGTH.lua
+    [main] nodz-Paste_Item_Properties_PITCH.lua
+    [main] nodz-Paste_Item_Properties_PLAYRATE.lua
+    [main] nodz-Paste_Item_Properties_FADES.lua
+    [main] nodz-Paste_Item_Properties_FADE-IN.lua
+    [main] nodz-Paste_Item_Properties_FADE-OUT.lua
     [nomain] memory/memory.txt
+    [nomain] ../lib/nodz-ReaApi.lua > lib/nodz-ReaApi.lua
+    [nomain] ../lib/nodz-LuaExtensions.lua > lib/nodz-LuaExtensions.lua
+    [nomain] ../lib/json.lua > lib/json.lua
 @changelog 
-     Added scripts to paste single properties to target items
+     - Renamed scripts. Shortened the prefix to nodz.
+     - Changed memory parsing from semicolon seperated string to json.
+     - Implemented shared lib directory into package functions
