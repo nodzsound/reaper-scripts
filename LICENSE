@@ -1,3 +1,7 @@
+This repository is licensed under Apache 2.0 Copyright 2026 Nico Dilz (see below), except 
+- lib/rtk.lua, which is Copyright 2023 jtackberry under the Apache 2.0 license (see below)
+- lib/json.lua, which is (c)2020 rxi and licensed under the MIT license (see the header of that file or lib/json_lua_License/LICENSE)     
+      
                                  Apache License
                            Version 2.0, January 2004
                         http://www.apache.org/licenses/
