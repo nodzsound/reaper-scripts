@@ -34,6 +34,7 @@
     [nomain] memory/memory.txt
     [nomain] ../lib/nodz-ReaApi.lua > lib/nodz-ReaApi.lua
     [nomain] ../lib/nodz-LuaExtensions.lua > lib/nodz-LuaExtensions.lua
+    [nomain] ../lib/json.lua > lib/json.lua
 @changelog 
      - Renamed scripts. Shortened the prefix to nodz.
      - Changed memory parsing from semicolon seperated string to json.
