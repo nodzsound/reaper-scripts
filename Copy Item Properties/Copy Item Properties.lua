@@ -1,5 +1,5 @@
 @description Copy Item Properties
-@version 1.0.2
+@version 1.0.3
 @author nodzsound
 @links 
      Website https://nico-dilz.com
@@ -36,6 +36,4 @@
     [nomain] ../lib/nodz-LuaExtensions.lua > lib/nodz-LuaExtensions.lua
     [nomain] ../lib/json.lua > lib/json.lua
 @changelog 
-     - Renamed scripts. Shortened the prefix to nodz.
-     - Changed memory parsing from semicolon seperated string to json.
-     - Implemented shared lib directory into package functions
+     - Fixed: json parser not found.
